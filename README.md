@@ -79,6 +79,7 @@
 
 ## Java 
 
+- [microsoft/copilot-sdk](https://github.com/microsoft/copilot-sdk) - Multi-platform SDK for integrating GitHub Copilot Agent into apps and services
 - [JarvisAntiVPN/jarvisguard](https://github.com/JarvisAntiVPN/jarvisguard) - The anti-VPN built to not block your real players
 - [cabaletta/baritone](https://github.com/cabaletta/baritone) - google maps for block game
 - [nerdsinspace/nocomment-master](https://github.com/nerdsinspace/nocomment-master) - block game military grade radar
